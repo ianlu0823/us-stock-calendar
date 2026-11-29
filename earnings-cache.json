@@ -2521,6 +2521,26 @@
       "source": "nasdaq"
     },
     {
+      "id": "2026-11-27:XYF:Sep/2026",
+      "symbol": "XYF",
+      "name": "X Financial",
+      "reportDate": "2026-11-27",
+      "reportTime": "unknown",
+      "reportTimeLabel": "Unknown",
+      "fiscalQuarterEnding": "Sep/2026",
+      "estimatesCount": "N/A",
+      "marketCap": 287609920,
+      "marketCapDisplay": "$287.6M",
+      "marketCapTier": "small",
+      "sector": "Finance",
+      "industry": "Finance: Consumer Services",
+      "country": "Cayman Islands",
+      "lastSale": "$5.21",
+      "netChange": "-0.02",
+      "percentChange": "-0.382%",
+      "source": "nasdaq"
+    },
+    {
       "id": "2026-11-27:SIDU:Sep/2026",
       "symbol": "SIDU",
       "name": "Sidus Space, Inc.",
@@ -12744,11 +12764,11 @@
   "meta": {
     "source": "nasdaq",
     "status": "ok",
-    "updatedAt": "2026-11-28T03:27:58.953Z",
-    "lastRefreshAttemptAt": "2026-11-28T03:27:58.953Z",
-    "startDate": "2026-11-21",
-    "endDate": "2027-01-27",
-    "eventCount": 637,
+    "updatedAt": "2026-11-29T02:30:52.220Z",
+    "lastRefreshAttemptAt": "2026-11-29T02:30:52.220Z",
+    "startDate": "2026-11-22",
+    "endDate": "2027-01-28",
+    "eventCount": 638,
     "stockDirectoryCount": 7372,
     "staleDates": [],
     "errors": []
