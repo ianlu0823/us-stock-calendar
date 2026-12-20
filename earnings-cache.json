@@ -30985,11 +30985,11 @@
     "source": "nasdaq",
     "status": "partial",
     "updatedAt": "2026-12-17T01:56:05.590Z",
-    "lastRefreshAttemptAt": "2026-12-19T01:05:01.140Z",
+    "lastRefreshAttemptAt": "2026-12-20T00:13:01.380Z",
     "startDate": "2026-12-12",
     "endDate": "2027-02-17",
     "eventCount": 1549,
-    "stockDirectoryCount": 1538,
+    "stockDirectoryCount": 1533,
     "staleDates": [
       "2026-12-14",
       "2026-12-15",
