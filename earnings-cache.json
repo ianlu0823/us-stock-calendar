@@ -30985,9 +30985,9 @@
     "source": "nasdaq",
     "status": "partial",
     "updatedAt": "2026-12-17T01:56:05.590Z",
-    "lastRefreshAttemptAt": "2026-12-20T00:13:01.380Z",
-    "startDate": "2026-12-12",
-    "endDate": "2027-02-17",
+    "lastRefreshAttemptAt": "2026-12-21T00:52:22.331Z",
+    "startDate": "2026-12-14",
+    "endDate": "2027-02-19",
     "eventCount": 1549,
     "stockDirectoryCount": 1533,
     "staleDates": [
@@ -31032,14 +31032,6 @@
       {
         "date": "stock-directory",
         "message": "Nasdaq screener network error: The operation was aborted due to timeout"
-      },
-      {
-        "date": "2026-12-12",
-        "message": "Nasdaq earnings for 2026-12-12 network error: The operation was aborted due to timeout"
-      },
-      {
-        "date": "2026-12-13",
-        "message": "Nasdaq earnings for 2026-12-13 network error: The operation was aborted due to timeout"
       },
       {
         "date": "2026-12-14",
@@ -31304,6 +31296,14 @@
       {
         "date": "2027-02-17",
         "message": "Nasdaq earnings for 2027-02-17 network error: The operation was aborted due to timeout"
+      },
+      {
+        "date": "2027-02-18",
+        "message": "Nasdaq earnings for 2027-02-18 network error: The operation was aborted due to timeout"
+      },
+      {
+        "date": "2027-02-19",
+        "message": "Nasdaq earnings for 2027-02-19 network error: The operation was aborted due to timeout"
       }
     ]
   }
